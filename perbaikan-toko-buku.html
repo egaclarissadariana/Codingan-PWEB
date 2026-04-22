@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toko Buku Online</title>
+  </head>
+  <body>
+    
+    <!-- PERBAIKAN 1: Menggunakan <header> dan <nav> -->
+    <header>
+      <h1>Toko Buku Nusantara</h1>
+      <nav>
+        <a href="#koleksi">Koleksi</a> |
+        <a href="#promo">Promo</a> |
+        <a href="#hubungi">Hubungi Kami</a>
+      </nav>
+    </header>
+
+    <!-- PERBAIKAN 2: Menggunakan <main> untuk konten utama -->
+    <main>
+      
+      <section id="koleksi">
+        <h2>Koleksi Terbaru</h2>
+        
+        <!-- PERBAIKAN 3: Menggunakan <article> dan <h3> (bukan h4) -->
+        <article>
+          <!-- PERBAIKAN 4: Menambahkan alt text -->
+          <img src="buku1.jpg" alt="Cover buku Belajar HTML dari Nol" />
+          <h3>Belajar HTML dari Nol</h3>
+          <p>Buku panduan lengkap untuk pemula web.</p>
+        </article>
+
+        <article>
+          <img src="buku2.jpg" alt="Cover buku CSS Modern" />
+          <h3>CSS Modern</h3>
+          <p>Kuasai layout dan desain responsif.</p>
+        </article>
+      </section>
+
+      <section id="promo">
+        <h2>Promo Bulan Ini</h2>
+        <p>Diskon 20% untuk semua buku pemrograman!</p>
+      </section>
+
+      <section id="hubungi">
+        <h2>Hubungi Kami</h2>
+        <form>
+          <!-- PERBAIKAN 5: Menambahkan <label> dan id pada input -->
+          <label for="nama">Nama Anda:</label>
+          <input type="text" id="nama" name="nama" placeholder="Nama Anda" required />
+          
+          <br><br>
+
+          <label for="email">Email Anda:</label>
+          <input type="email" id="email" name="email" placeholder="Email Anda" required />
+          
+          <br><br>
+
+          <button type="submit">Kirim</button>
+        </form>
+      </section>
+
+    </main>
+
+    <!-- PERBAIKAN 6: Menggunakan <footer> -->
+    <footer>
+      <p>© 2026 Toko Buku Nusantara. Semua hak dilindungi.</p>
+    </footer>
+
+  </body>
+</html>
