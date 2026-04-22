@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nama Anda - Web Developer dalam Pembelajaran</title>
+</head>
+<body>
+
+    <!-- 1. HEADER dengan navigasi internal -->
+    <header>
+        <h1>Nama Lengkap Anda</h1>
+        <nav aria-label="Navigasi utama">
+            <ul>
+                <li><a href="#tentang">Tentang Saya</a></li>
+                <li><a href="#keahlian">Keahlian</a></li>
+                <li><a href="#proyek">Proyek</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- 2. TENTANG SAYA -->
+        <section id="tentang" aria-labelledby="judul-tentang">
+            <h2>Tentang Saya</h2>
+            <p id="judul-tentang" class="visually-hidden">Latar belakang dan motivasi saya</p>
+            
+            <p>Halo! Saya adalah seorang mahasiswa yang sedang mendalami dunia web development. Latar belakang pendidikan saya adalah di bidang teknologi informasi, dan saya memiliki ketertarikan yang besar terhadap bagaimana teknologi dapat memecahkan masalah sehari-hari.</p>
+            
+            <p>Saya memutuskan untuk belajar web development karena ingin menciptakan solusi digital yang dapat diakses oleh banyak orang. Saya tertarik pada aspek kreativitas dalam membangun antarmuka yang user-friendly serta logika di balik fungsionalitas sebuah website.</p>
+            
+            <p>Saat ini saya sedang dalam perjalanan belajar yang menyenangkan, menguasai HTML sebagai fondasi, dan akan melanjutkan ke CSS serta JavaScript untuk membangun website yang lebih interaktif dan menarik.</p>
+        </section>
+
+        <!-- 3. KEAHLIAN / SKILLS -->
+        <section id="keahlian" aria-labelledby="judul-keahlian">
+            <h2>Keahlian / Skills</h2>
+            <p id="judul-keahlian" class="visually-hidden">Daftar kemampuan yang sedang saya pelajari</p>
+            
+            <p>Berikut adalah teknologi dan skill yang sedang saya pelajari:</p>
+            
+            <ul>
+                <li><strong>HTML5</strong> — Sedang belajar (memahami semantic elements dan accessibility)</li>
+                <li><strong>CSS3</strong> — Akan dipelajari (layout, flexbox, grid, dan responsive design)</li>
+                <li><strong>JavaScript</strong> — Akan dipelajari (DOM manipulation dan interaktivitas)</li>
+                <li><strong>Git & GitHub</strong> — Pemula (version control dan kolaborasi)</li>
+                <li><strong>Responsive Design</strong> — Sedang dipelajari (mobile-first approach)</li>
+                <li><strong>Problem Solving</strong> — Terus dikembangkan</li>
+            </ul>
+        </section>
+
+        <!-- 4. PROYEK / KARYA -->
+        <section id="proyek" aria-labelledby="judul-proyek">
+            <h2>Proyek / Karya</h2>
+            <p id="judul-proyek" class="visually-hidden">Proyek-proyek yang telah dan akan saya kerjakan</p>
+            
+            <p>Berikut adalah beberapa proyek yang sedang dan akan saya kerjakan:</p>
+            
+            <article>
+                <h3>Personal Landing Page</h3>
+                <p>Ini adalah proyek pertama saya dalam belajar HTML. Halaman ini merepresentasikan diri saya sebagai developer yang sedang belajar. Proyek ini akan terus dikembangkan dengan menambahkan CSS untuk styling dan JavaScript untuk interaktivitas.</p>
+                <p><strong>Teknologi:</strong> HTML5</p>
+                <p><strong>Status:</strong> Dalam pengembangan</p>
+            </article>
+
+            <article>
+                <h3>Website Portfolio Interaktif (Rencana)</h3>
+                <p>Proyek yang saya rencanakan untuk masa depan adalah membuat website portfolio yang lebih kompleks dengan fitur-fitur seperti dark mode, animasi smooth scrolling, dan form kontak yang berfungsi. Saya ingin website ini dapat menampilkan proyek-proyek saya dengan lebih menarik.</p>
+                <p><strong>Teknologi (Rencana):</strong> HTML5, CSS3, JavaScript</p>
+                <p><strong>Status:</strong> Perencanaan</p>
+            </article>
+        </section>
+
+        <!-- Section Tambahan (Opsional) - Journey Belajar -->
+        <section id="journey" aria-labelledby="judul-journey">
+            <h2>Journey Belajar</h2>
+            <p id="judul-journey" class="visually-hidden">Perjalanan pembelajaran saya</p>
+            
+            <p>Saya memulai perjalanan belajar web development pada tahun 2026. Setiap hari saya meluangkan waktu untuk belajar konsep-konsep baru dan mempraktikkannya melalui proyek-proyek kecil.</p>
+            
+            <p>Target saya dalam 3 bulan ke depan adalah menguasai dasar-dasar HTML, CSS, dan JavaScript, serta mampu membuat website yang responsive dan fungsional.</p>
+        </section>
+
+        <!-- 5. KONTAK -->
+        <section id="kontak" aria-labelledby="judul-kontak">
+            <h2>Kontak</h2>
+            <p id="judul-kontak" class="visually-hidden">Formulir kontak dan informasi sosial media</p>
+            
+            <p>Tertarik untuk berkolaborasi atau sekadar ingin menyapa? Silakan hubungi saya melalui form di bawah ini atau melalui media sosial profesional saya:</p>
+            
+            <form action="#" method="POST">
+                <fieldset>
+                    <legend>Kirim Pesan</legend>
+                    
+                    <p>
+                        <label for="nama">Nama Lengkap:</label><br>
+                        <input type="text" id="nama" name="nama" required placeholder="Masukkan nama Anda">
+                    </p>
+                    
+                    <p>
+                        <label for="email">Email:</label><br>
+                        <input type="email" id="email" name="email" required placeholder="contoh@email.com">
+                    </p>
+                    
+                    <p>
+                        <label for="subjek">Subjek:</label><br>
+                        <input type="text" id="subjek" name="subjek" required placeholder="Subjek pesan">
+                    </p>
+                    
+                    <p>
+                        <label for="pesan">Pesan:</label><br>
+                        <textarea id="pesan" name="pesan" rows="5" required placeholder="Tulis pesan Anda di sini..."></textarea>
+                    </p>
+                    
+                    <p>
+                        <button type="submit">Kirim Pesan</button>
+                    </p>
+                </fieldset>
+            </form>
+            
+            <h3>Media Sosial Profesional</h3>
+            <ul>
+                <li>
+                    <a href="https://github.com/username-anda" target="_blank" rel="noopener noreferrer">
+                        GitHub: username-anda
+                    </a> 
+                    <em>(placeholder - ganti dengan username GitHub Anda)</em>
+                </li>
+                <li>
+                    <a href="https://linkedin.com/in/username-anda" target="_blank" rel="noopener noreferrer">
+                        LinkedIn: username-anda
+                    </a> 
+                    <em>(placeholder - ganti dengan username LinkedIn Anda)</em>
+                </li>
+            </ul>
+        </section>
+    </main>
+
+    <!-- 6. FOOTER -->
+    <footer>
+        <p>&copy; 2026 Nama Lengkap Anda. Semua hak dilindungi.</p>
+        <p>Dibuat dengan ❤️ menggunakan HTML5</p>
+        <p><small>Proyek pembelajaran web development - Bab 2 (HTML)</small></p>
+    </footer>
+
+</body>
+</html>
